@@ -13,7 +13,7 @@ export function applyChrome(){
   const ar = state.lang === 'ar';
   document.body.classList.toggle('ar', ar);
   document.documentElement.lang = state.lang;
-  document.title = t('title');
+  document.title = t('docTitle'); /* 'title' is the championship-titles label */
   const set = (id, key) => { const el = $(id); if(el) el.innerHTML = t(key); };
   set('t-eyebrow', 'eyebrow'); set('t-h1', 'h1'); set('t-footer', 'footer');
   set('tab-groups', 'groups'); set('tab-knockout', 'knockout');

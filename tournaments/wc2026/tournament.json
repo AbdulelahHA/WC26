@@ -731,7 +731,7 @@
  },
  "text": {
   "en": {
-   "title": "WC26 — World Cup 2026 Live · Mecca Time",
+   "docTitle": "WC26 — World Cup 2026 Live · Mecca Time",
    "eyebrow": "FIFA World Cup · Mexico – Canada – United States",
    "h1": "WORLD CUP 2026",
    "koSub": "32 teams · The road to the Final",
@@ -742,7 +742,7 @@
    "scorersTitle": "All-Time Top Scorers"
   },
   "ar": {
-   "title": "كأس العالم 2026 مباشر",
+   "docTitle": "كأس العالم 2026 مباشر",
    "eyebrow": "كأس العالم · المكسيك – كندا – أمريكا",
    "h1": "كأس العالم 2026",
    "koSub": "٣٢ منتخباً · الطريق إلى النهائي",
